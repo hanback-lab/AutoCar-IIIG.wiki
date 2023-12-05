@@ -1,4 +1,4 @@
-Among the optional sensors of AIoT Auto Vi II, the class that can obtain ADC sensor information
+Among the optional sensors of AIoT Auto Car III G, the class that can obtain ADC sensor information
 
 ------------------
 ## Class ADC
