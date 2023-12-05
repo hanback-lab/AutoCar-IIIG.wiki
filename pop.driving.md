@@ -15,17 +15,17 @@ Class that moves by driving the motor of AIoT AutoCar III G
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`forward(speed=None,cm=None)` : Method to move AutoCar forward  
+&nbsp;&nbsp;&nbsp;&nbsp;`forward(throttle=None,cm=None)` : Method to move AutoCar forward  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : moving speed, 0 ~ 100  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`throttle` : moving speed, 0 ~ 100  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cm` : moving distance, Unit is cm, distance is unlimited if nothing is passed
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`backward(speed=None,cm=None)` : Method to move AutoCar backward  
+&nbsp;&nbsp;&nbsp;&nbsp;`backward(throttle=None,cm=None)` : Method to move AutoCar backward  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : moving speed, 0 ~ 100  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`throttle` : moving speed, 0 ~ 100  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cm` : moving distance, Unit is cm, distance is unlimited if nothing is passed
 <br/>
 
