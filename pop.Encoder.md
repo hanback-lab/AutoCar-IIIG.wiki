@@ -6,7 +6,7 @@ Classes that can obtain Encoder information of AIoT Auto Car III G
 
 * **Initialization**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`Encoder(dev='can0',bitrate=500000)` : Battery object.  
+&nbsp;&nbsp;&nbsp;&nbsp;`Encoder(dev='can0',bitrate=500000)` : Encoder object.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`dev` : Can device. Default 'can0'.  
