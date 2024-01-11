@@ -11,7 +11,7 @@ The library installation process is as follows.
     2. Copy the downloaded file to the device. Utilize scp, samba, etc.
 
     3. Enter the following command in terminal
-        - sudo pip3 install pop_autocar_iii_g-1.0.0-py3-none-any.whl
+        - sudo pip3 install pop_AutoCar3_G-1.0.0-py3-none-any.whl
 
 The path where the pop library is installed is as follows.
      - /usr/local/lib/python3.x/dist-pacakges/pop
