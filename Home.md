@@ -5,7 +5,7 @@ You can check API information of Pop Library used in AutoCar III G through the p
 The library installation process is as follows.
 
     1. Download the installation file from the following link
-    [Donwload Link](https://github.com/hanback-docs/AutoCar-IIIG/wiki/)
+    [Donwload Link](http://hanback-nas.synology.me:5000/sharing/wWVfAjRvX)
 
     2. Copy the downloaded file to the device. Utilize scp, samba, etc.
 
